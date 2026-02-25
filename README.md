@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align="left">Hello EveryOne 👋</h1>
+</div>
 
-<!--
-**DharshanMarusamy/DharshanMarusamy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+### 🧑‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 BE — Computer and Communication Engineering (CCE)
+* 🏫 Pre-Final Year Student
+* 💻 Passionate Full Stack Developer (Python + Fast API)
+* 🧠 LeetCode & Competitive Programming Enthusiast
+* ⚡ Building real-world backend systems
+* 📧 [dharshanmarusamy@gmail.com](mailto:dharshanmarusamy@gmail.com)
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png" width="100%">
+
+### 🛠 Tech Stack
+
+<div align="center">
+  
+ <a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,java,html,css,js,mysql,git,github,vscode,pycharm,anaconda,aws,windows" alt="Tech Stack"/>
+</a>
+</div>
+
+### 🎯 Current Focus
+
+* 🧱 Building scalable backend applications with Fast API
+* 📚 Strengthening core CS fundamentals
+* 🚀 Cracking top product-based company roles
+
+
