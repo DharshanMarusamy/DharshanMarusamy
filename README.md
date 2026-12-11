@@ -78,10 +78,10 @@
 
 ## 🛠️ Tech Arsenal
 
-<div align="center">
-
+<div align="left">
+ 
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,kubernetes,jenkins,git,github,githubactions,aws,python,java,flask,fastapi,mysql,sqlite,vscode&theme=dark" />
-
+ 
 </div>
 
 <br/>
@@ -102,7 +102,7 @@
 
 ## 🎯 Currently Leveling Up
 
-<div align="center">
+<div align="left">
 
 | | Focus | Goal |
 |:-:|:--|:--|
@@ -116,7 +116,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 <table>
 <tr>
